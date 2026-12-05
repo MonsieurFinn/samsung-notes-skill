@@ -1,0 +1,16 @@
+{
+ "absaetze": [
+  {"text": "Lernzettel: Photosynthese", "size": 12, "bold": true, "farbe": "#3396FF"},
+  {"text": "Pflanzen bauen aus Licht, Wasser und CO2 Zucker auf."},
+  {"text": "Merksatz: Licht liefert die Energie", "markiert": [[0, 8, "#FFF400"]], "fett": [[10, 35]]},
+  {"text": "Ort: Chloroplasten", "liste": "punkt"},
+  {"text": "Farbstoff: Chlorophyll", "liste": "punkt"},
+  {"text": "Lichtreaktion", "liste": "nummer", "nummer": 1},
+  {"text": "Calvin-Zyklus", "liste": "nummer", "nummer": 2},
+  {"text": "Formel wiederholen", "liste": "check_erledigt"},
+  {"text": "Aufgaben im Buch rechnen", "liste": "check"}
+ ],
+ "textfelder": [
+  {"text": "6 CO2 + 6 H2O -> C6H12O6 + 6 O2", "x": 1000, "y": 300, "size": 7}
+ ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+status.txt
+ausgaben/
+tests/
+*.sdocx.bak
+.DS_Store
+Thumbs.db
+# Eigene Notizen/PDFs nicht versehentlich committen; nur die neutralen Vorlagen und Beispiele
+*.sdocx
+*.pdf
+!vorlagen/*.sdocx
+!beispiele/*.pdf

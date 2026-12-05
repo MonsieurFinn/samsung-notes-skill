@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 720 >>
+stream
+BT /F1 16 Tf 60 772 Td (Beispiel-Arbeitsblatt: Hauptstaedte) Tj ET
+BT /F1 11 Tf 60 742 Td (Trage die Hauptstadt ein und kreuze den Kontinent an.) Tj ET
+0.8 w
+60 712 m 540 712 l S
+60 682 m 540 682 l S
+60 652 m 540 652 l S
+60 622 m 540 622 l S
+60 592 m 540 592 l S
+60 562 m 540 562 l S
+60 712 m 60 562 l S
+210 712 m 210 562 l S
+380 712 m 380 562 l S
+460 712 m 460 562 l S
+540 712 m 540 562 l S
+BT /F1 10 Tf 65 692.5 Td (Land) Tj ET
+BT /F1 10 Tf 215 692.5 Td (Hauptstadt) Tj ET
+BT /F1 10 Tf 385 692.5 Td (Europa) Tj ET
+BT /F1 10 Tf 465 692.5 Td (Asien) Tj ET
+BT /F1 10 Tf 65 662.5 Td (Frankreich) Tj ET
+BT /F1 10 Tf 65 632.5 Td (Japan) Tj ET
+BT /F1 10 Tf 65 602.5 Td (Italien) Tj ET
+BT /F1 10 Tf 65 572.5 Td (Indien) Tj ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 425 >>
+stream
+BT /F1 16 Tf 60 772 Td (Seite 2: Rechnen) Tj ET
+0.8 w
+60 732 m 410 732 l S
+60 702 m 410 702 l S
+60 672 m 410 672 l S
+60 642 m 410 642 l S
+60 612 m 410 612 l S
+60 732 m 60 612 l S
+260 732 m 260 612 l S
+410 732 m 410 612 l S
+BT /F1 10 Tf 65 712.5 Td (Aufgabe) Tj ET
+BT /F1 10 Tf 265 712.5 Td (Ergebnis) Tj ET
+BT /F1 10 Tf 65 682.5 Td (7 + 5) Tj ET
+BT /F1 10 Tf 65 652.5 Td (9 x 3) Tj ET
+BT /F1 10 Tf 65 622.5 Td (48 : 6) Tj ET
+
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+0000001115 00000 n 
+0000001241 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1717
+%%EOF

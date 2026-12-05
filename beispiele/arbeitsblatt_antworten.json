@@ -1,0 +1,16 @@
+{"eintraege": [
+  {"seite": 1, "suche": "Trage die Hauptstadt ein", "markieren": true, "markerfarbe": "hellblau"},
+  {"seite": 1, "zelle": [0, 1, 1], "text": "Paris"},
+  {"seite": 1, "zelle": [0, 1, 2], "kreuz": true},
+  {"seite": 1, "zelle": [0, 2, 1], "text": "Tokio"},
+  {"seite": 1, "zelle": [0, 2, 3], "kreuz": true},
+  {"seite": 1, "zelle": [0, 3, 1], "text": "Rom"},
+  {"seite": 1, "zelle": [0, 3, 2], "kreuz": true},
+  {"seite": 1, "zelle": [0, 4, 1], "text": "Neu-Delhi"},
+  {"seite": 1, "zelle": [0, 4, 3], "kreuz": true},
+  {"seite": 2, "zelle": [0, 1, 1], "text": "12"},
+  {"seite": 2, "zelle": [0, 2, 1], "text": "27"},
+  {"seite": 2, "zelle": [0, 3, 1], "text": "8", "markieren": true},
+  {"seite": 2, "suche": "9 x 3", "einkreisen": true},
+  {"seite": 2, "rect": [220, 205, 245, 228], "haken": true}
+]}
